@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FUNFINITY - Fun educational games for kids aged 6 to 12.">
+
+    <title>FUNFINITY | Learn. Play. Grow.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="logo">FUNFINITY<span>★</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#rewards">Rewards</a>
+        </nav>
+
+        <button class="profile-btn">My Profile 👤</button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="welcome-tag">✨ Welcome to the Fun Zone!</span>
+
+            <h1>
+                Where Learning<br>
+                Becomes an <span>Adventure!</span>
+            </h1>
+
+            <p>
+                Play exciting games, solve puzzles, earn stars
+                and discover something new every day!
+            </p>
+
+            <a href="#games" class="play-btn">
+                Explore Games 🚀
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="game-emoji">🎮</div>
+            <div class="floating-star">⭐</div>
+            <div class="floating-rocket">🚀</div>
+        </div>
+
+    </section>
+
+
+    <!-- GAME STATISTICS -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2>5</h2>
+            <p>Fun Games</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>⭐</h2>
+            <p>Earn Rewards</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>🎯</h2>
+            <p>Daily Challenges</p>
+        </div>
+
+    </section>
+
+
+    <!-- GAMES SECTION -->
+    <section class="games-section" id="games">
+
+        <div class="section-heading">
+            <span>🎯 PICK YOUR ADVENTURE</span>
+            <h2>Choose Your Game!</h2>
+            <p>Every game is a new opportunity to learn and have fun.</p>
+        </div>
+
+
+        <div class="games-container">
+
+            <!-- MATH GAME -->
+            <div class="game-card math-card">
+                <div class="game-icon">🧮</div>
+                <h3>Math Adventure</h3>
+                <p>Make numbers your best friends with exciting math challenges.</p>
+                <button onclick="startGame('math')">Play Now →</button>
+            </div>
+
+
+            <!-- MEMORY GAME -->
+            <div class="game-card memory-card">
+                <div class="game-icon">🧠</div>
+                <h3>Memory Match</h3>
+                <p>Test your memory by matching colorful cards.</p>
+                <button onclick="startGame('memory')">Play Now →</button>
+            </div>
+
+
+            <!-- WORD GAME -->
+            <div class="game-card word-card">
+                <div class="game-icon">🔤</div>
+                <h3>Word Wizard</h3>
+                <p>Discover new words and become a spelling champion.</p>
+                <button onclick="startGame('words')">Play Now →</button>
+            </div>
+
+
+            <!-- PUZZLE GAME -->
+            <div class="game-card puzzle-card">
+                <div class="game-icon">🧩</div>
+                <h3>Puzzle Planet</h3>
+                <p>Challenge your brain with interesting puzzles.</p>
+                <button onclick="startGame('puzzle')">Play Now →</button>
+            </div>
+
+
+            <!-- REWARDS -->
+            <div class="game-card reward-card" id="rewards">
+                <div class="game-icon">🏆</div>
+                <h3>Rewards & Progress</h3>
+                <p>Collect stars, unlock badges and celebrate your achievements.</p>
+                <button onclick="startGame('rewards')">View Rewards →</button>
+            </div>
+
+        </div>
+
+    </section>
+    
+<!-- GAME PLAY AREA -->
+
+<section class="game-play-area" id="game-play-area">
+
+    <div class="game-play-header">
+        <h2 id="game-title">Your Adventure Starts Here!</h2>
+        <button onclick="closeGame()" class="close-btn">
+            ✕ Close
+        </button>
+    </div>
+
+    <div id="game-content">
+        <p>Choose a game and start playing!</p>
+    </div>
+
+</section>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>FUNFINITY ⭐</h2>
+        <p>Learn. Play. Grow. | Made for curious minds 💜</p>
+        <p>© 2026 FUNFINITY. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/math.js"></script>
+    <script src="js/memory.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
