@@ -545,3 +545,114 @@ footer p {
     font-weight: 900;
     margin: 25px;
 }
+
+/* =====================================
+   FUNFINITY - WORD WIZARD STYLING
+===================================== */
+
+.word-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    color: #7956D8;
+    font-weight: 700;
+}
+
+.word-emoji {
+    font-size: 75px;
+    margin: 20px 0;
+    animation: wordBounce 1.5s infinite;
+}
+
+.word-clue {
+    color: #493477;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.word-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(120px, 200px));
+    justify-content: center;
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.word-option {
+    padding: 16px;
+    border: 2px solid #E5DAFF;
+    border-radius: 15px;
+    background: #F3EEFF;
+    color: #6746B8;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.word-option:hover:not(:disabled) {
+    background: #7956D8;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.word-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.word-option.word-correct {
+    background: #D8F8E5;
+    border-color: #36B879;
+    color: #16834D;
+}
+
+.word-option.word-wrong {
+    background: #FFE0E0;
+    border-color: #E05252;
+    color: #C03939;
+}
+
+#word-feedback {
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.word-result {
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.word-result h2 {
+    color: #7956D8;
+    margin: 15px 0;
+}
+
+.word-result h3 {
+    color: #F2A900;
+    font-size: 25px;
+}
+
+@keyframes wordBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 450px) {
+    .word-options {
+        grid-template-columns: repeat(2, minmax(100px, 1fr));
+        gap: 10px;
+    }
+
+    .word-option {
+        padding: 12px 6px;
+        font-size: 14px;
+    }
+
+    .word-stats {
+        gap: 12px;
+        font-size: 14px;
+    }
+}
