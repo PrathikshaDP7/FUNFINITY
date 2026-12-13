@@ -34,6 +34,9 @@ function startGame(game) {
     } else if (game === "words") {
 
         startWordGame();
+        
+    } else if (game === "puzzle") {
+        startPuzzleGame();
 
     } else {
 
